@@ -52,3 +52,4 @@ Webサーバー環境を簡単に構築できる XAMPP または MAMP の利用�
 - **フロントエンド**: HTML, CSS, JavaScript (ES6+)
 - **データ管理**: PHP Sessions
 - **非同期通信**: Fetch API
+
