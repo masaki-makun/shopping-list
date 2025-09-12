@@ -12,7 +12,7 @@
 <body>
 
     <div class="container">
-        <h1>買い物リスト 📝</h1>
+        <h1>買い物リスト</h1>
 
         <form id="add-form" action="app/add_item.php" method="post">
             <input type="text" name="item_name" placeholder="新しい商品を追加" required>
